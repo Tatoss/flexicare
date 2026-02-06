@@ -1,0 +1,1844 @@
+Uri: https://flexycare.co.uk/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/about-us/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\about-us\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/cleaning/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\cleaning\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/contact-us/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\contact-us\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/cookies-policy/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\cookies-policy\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/domiciliary-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\domiciliary-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/downloads/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\downloads\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/get-started/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\get-started\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/holiday-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\holiday-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/hospital-to-home/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\hospital-to-home\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/jobs/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\jobs\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/join-us/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\join-us\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/live-in-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\live-in-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/login-4/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\login-4\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/night-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\night-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/our-carers/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\our-carers\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/palliative-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\palliative-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/password-reset/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\password-reset\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/personal-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\personal-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/register/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\register\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/respite-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\respite-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/social-companionship/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\social-companionship\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/specialist-care/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\specialist-care\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/staffing/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\staffing\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/work-for-us/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\work-for-us\index.htm
+Content Type: text/html
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/cookie-popup.min.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\cookie-popup.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/cookie-popup.min.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\cookie-popup.min-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/dosis/Dosis-Regular.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\dosis\Dosis-Regular.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/dosis/Dosis-Regular.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\dosis\Dosis-Regular.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/css/font-awesome.min.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\css\font-awesome.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/css/font-awesome.min.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\css\font-awesome.min-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/fonts/fontawesome-webfont.eot?
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\fonts\fontawesome-webfont-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/fonts/fontawesome-webfont.eot?v=4.7.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\fonts\fontawesome-webfont.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/fonts/fontawesome-webfont.svg?v=4.7.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\fonts\fontawesome-webfont.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/fonts/fontawesome-webfont.ttf?v=4.7.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\fonts\fontawesome-webfont.ttf
+Content Type: font/ttf
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/fonts/fontawesome-webfont.woff2?v=4.7.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\fonts\fontawesome-webfont.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/font-awesome/fonts/fontawesome-webfont.woff?v=4.7.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\font-awesome\fonts\fontawesome-webfont.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/fonts.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\fonts.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/fonts.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\fonts-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/hind/Hind-Regular.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\hind\Hind-Regular.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/hind/Hind-Regular.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\hind\Hind-Regular.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-Bold.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-Bold.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-Bold.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-Bold.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-Medium.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-Medium.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-Regular.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-Regular.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-Regular.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-Regular.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-SemiBold.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-SemiBold.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/montserrat/Montserrat-SemiBold.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\montserrat\Montserrat-SemiBold.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/open-sans/OpenSans-Bold.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\open-sans\OpenSans-Bold.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/open-sans/OpenSans-Bold.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\open-sans\OpenSans-Bold.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/open-sans/OpenSans-Regular.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\open-sans\OpenSans-Regular.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/fonts/open-sans/OpenSans-Regular.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\fonts\open-sans\OpenSans-Regular.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/ajax-loader.gif
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\ajax-loader.gif
+Content Type: image/gif
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/block-all.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\block-all.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/Cookie-pop-up-black.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\Cookie-pop-up-black.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/Cookie-pop-up-blue.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\Cookie-pop-up-blue.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/Cookie-pop-up-white.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\Cookie-pop-up-white.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/cookie-popup-wibele-blue-black-bg.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\cookie-popup-wibele-blue-black-bg.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/cookie-popup-wibele-white-bg.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\cookie-popup-wibele-white-bg.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/essential.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\essential.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/functionality.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\functionality.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/icons8_Delete_1.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\icons8_Delete_1.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/statistics.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\statistics.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/targeting.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\targeting.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/images/ui-icons_ffffff_256x240.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\images\ui-icons_ffffff_256x240.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/jquery-ui.min.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\jquery-ui.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/jquery-ui.min.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\jquery-ui.min-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/css/style.min.css?ver=5.3.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\css\style.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/js/cookie-list.js?ver=5.3.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\js\cookie-list.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/js/cookie-popup.js?ver=5.3.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\js\cookie-popup.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/js/jquery.base64.min.js?ver=5.3.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\js\jquery.base64.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/js/service-facebook-pixel.js?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\js\service-facebook-pixel.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/js/service-facebook-pixel.js?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\js\service-facebook-pixel-1.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ct-ultimate-gdpr/assets/js/shortcode-block-cookie.js?ver=5.3.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ct-ultimate-gdpr\assets\js\shortcode-block-cookie.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js?ver=9.11.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\google-analytics-for-wordpress\assets\js\frontend-gtag.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=dc91b64a15c979eb9acace3fe2754b5f
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\assets\js\dist\scripts-theme.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=501a987060f4426fb517400c73c7fc1e
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\assets\js\dist\utils.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=639b4ac21c17c9dc304b05db4a3d3293
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\assets\js\dist\vendor-theme.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/images/gf-creditcards-check.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\images\gf-creditcards-check.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/images/gf-creditcards.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\images\gf-creditcards.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=2.9.4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\js\gravityforms.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=2.9.4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\js\jquery.json.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/legacy/css/browsers.min.css?ver=2.9.4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\legacy\css\browsers.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/legacy/css/chosen-sprite.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\legacy\css\chosen-sprite.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/legacy/css/chosen-sprite@2x.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\legacy\css\chosen-sprite@2x.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/legacy/css/formreset.min.css?ver=2.9.4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\legacy\css\formreset.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/legacy/css/formsmain.min.css?ver=2.9.4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\legacy\css\formsmain.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/gravityforms/legacy/css/readyclass.min.css?ver=2.9.4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\gravityforms\legacy\css\readyclass.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/pickadate/default.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\pickadate\default.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/pickadate/default.date.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\pickadate\default.date.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/pickadate/default.time.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\pickadate\default.time.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/select2/select2.min.css?ver=4.0.13
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\select2\select2.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/simplebar.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\simplebar.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-account.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-account.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-crop.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-crop.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-fileupload.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-fileupload.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-fonticons-fa.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-fonticons-fa.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-fonticons-ii.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-fonticons-ii.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-misc.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-misc.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-modal.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-modal.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-old-default.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-old-default.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-profile.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-profile.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-raty.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-raty.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-responsive.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-responsive.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-styles.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-styles.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/css/um-tipsy.css?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\css\um-tipsy.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/fontawesome-webfont.eot?v=4.2.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\fontawesome-webfont.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/fontawesome-webfont.svg?v=4.2.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\fontawesome-webfont.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/fontawesome-webfont.ttf?v=4.2.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\fontawesome-webfont.ttf
+Content Type: font/ttf
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/fontawesome-webfont.woff?v=4.2.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\fontawesome-webfont.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/ionicons.eot?v=2.0.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\ionicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/ionicons.svg?v=2.0.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\ionicons.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/ionicons.ttf?v=2.0.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\ionicons.ttf
+Content Type: font/ttf
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/ionicons.woff?v=2.0.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\ionicons.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/raty.eot
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\raty.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/raty.eot?
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\raty-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/raty.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\raty.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/raty.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\raty.ttf
+Content Type: font/ttf
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/font/raty.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\font\raty.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/img/loading-dots.gif
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\img\loading-dots.gif
+Content Type: image/gif
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/img/loading.gif
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\img\loading.gif
+Content Type: image/gif
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/pickadate/picker.date.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\pickadate\picker.date.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/pickadate/picker.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\pickadate\picker.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/pickadate/picker.time.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\pickadate\picker.time.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/select2/select2.full.min.js?ver=4.0.13
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\select2\select2.full.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/simplebar.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\simplebar.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-account.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-account.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-conditional.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-conditional.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-crop.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-crop.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-fileupload.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-fileupload.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-functions.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-functions.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-gdpr.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-gdpr.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-jquery-form.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-jquery-form.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-modal.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-modal.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-profile.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-profile.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-raty.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-raty.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-responsive.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-responsive.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-scripts.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-scripts.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/ultimate-member/assets/js/um-tipsy.min.js?ver=2.6.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\ultimate-member\assets\js\um-tipsy.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-advanced-pdf/asset/css/front_end.css?ver=1.1.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-advanced-pdf\asset\css\front_end.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-advanced-pdf/asset/js/ajaxsave.js?ver=1.1.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-advanced-pdf\asset\js\ajaxsave.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/dist/css/frontend.css?ver=dfd3b8d2ce68f47df57d
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\dist\css\frontend.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=598383a28ac5f9f156e4
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\dist\css\job-listings.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/dist/fonts/job-manager.4caa8a6f.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\dist\fonts\job-manager.4caa8a6f.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/dist/images/ajax-loader.ea183bf2.gif
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\dist\images\ajax-loader.ea183bf2.gif
+Content Type: image/gif
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/dist/js/ajax-filters.js?ver=c5bec04f6b16bac452bc
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\dist\js\ajax-filters.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/lib/jquery-deserialize/jquery.deserialize.js?ver=1.2.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\lib\jquery-deserialize\jquery.deserialize.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/lib/select2/select2.full.min.js?ver=4.0.10
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\lib\select2\select2.full.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/plugins/wp-job-manager/assets/lib/select2/select2.min.css?ver=4.0.10
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\plugins\wp-job-manager\assets\lib\select2\select2.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/fl-icons.css?ver=3.3
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\fl-icons.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/flatsome.css?ver=3.4.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\flatsome.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/icons/fl-icons.eot
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\icons\fl-icons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/icons/fl-icons.svg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\icons\fl-icons.svg
+Content Type: image/svg+xml
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/icons/fl-icons.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\icons\fl-icons.ttf
+Content Type: font/ttf
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/icons/fl-icons.woff
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\icons\fl-icons.woff
+Content Type: font/woff
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/css/icons/fl-icons.woff2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\css\icons\fl-icons.woff2
+Content Type: font/woff2
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/img/shadow@2x.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\img\shadow@2x.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/img/underline.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\img\underline.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/js/flatsome.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\js\flatsome.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/assets/libs/packery.pkgd.min.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\assets\libs\packery.pkgd.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/inc/extensions/flatsome-live-search/flatsome-live-search.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\inc\extensions\flatsome-live-search\flatsome-live-search.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-content/themes/flatsome/style.css?ver=3.4.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\themes\flatsome\style.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2016/04/dome-1024x614.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2016\04\dome-1024x614.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2016/04/dome-300x180.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2016\04\dome-300x180.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2016/04/dome-768x461.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2016\04\dome-768x461.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2016/04/dome.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2016\04\dome.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2016/12/ui-48px-glyph-1_check-circle-07-1.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2016\12\ui-48px-glyph-1_check-circle-07-1.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_126288035.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_126288035.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_151335653.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_151335653.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_216104344-300x150.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_216104344-300x150.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_216104344-768x384.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_216104344-768x384.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_216104344.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_216104344.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_250504516-300x150.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_250504516-300x150.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_250504516-768x384.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_250504516-768x384.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2017/03/shutterstock_250504516.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2017\03\shutterstock_250504516.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Care-1-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Care-1-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Care-1-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Care-1-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Care-1-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Care-1-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/cropped-favicon-180x180.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\cropped-favicon-180x180.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/cropped-favicon-192x192.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\cropped-favicon-192x192.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/cropped-favicon-32x32.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\cropped-favicon-32x32.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/FLEXY-CARE_Staffing_Brochure.pdf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\FLEXY-CARE_Staffing_Brochure.pdf
+Content Type: application/pdf
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/i5-1024x682.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\i5-1024x682.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/i5.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\i5.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-10-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-10-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-10.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-10.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-11-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-11-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-11.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-11.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-13-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-13-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-13.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-13.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-14-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-14-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-14.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-14.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-15-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-15-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-15.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-15.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-9-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-9-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Icons-9.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Icons-9.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/iStock-533704198-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\iStock-533704198-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/iStock-836461530.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\iStock-836461530.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/iStock-849181696.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\iStock-849181696.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/iStock-849182726.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\iStock-849182726.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/iStock-874794192-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\iStock-874794192-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Logo-1.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Logo-1.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2018/02/Logo.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2018\02\Logo.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon1-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon1-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon1.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon1.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon2-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon2-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon2.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon2.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon3-150x150.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon3-150x150.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/Icon3.png
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\Icon3.png
+Content Type: image/png
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/iStock-590294098-1024x637.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\iStock-590294098-1024x637.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/iStock-590294098-300x187.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\iStock-590294098-300x187.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/iStock-590294098-768x478.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\iStock-590294098-768x478.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2019/05/iStock-590294098.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2019\05\iStock-590294098.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Care-1-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Care-1-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Care-1-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Care-1-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Care-1-2048x1365.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Care-1-2048x1365.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Care-1-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Care-1-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Care-1-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Care-1-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/caregiver-in-park-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\caregiver-in-park-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/caregiver-in-park-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\caregiver-in-park-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/caregiver-in-park-2048x1365.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\caregiver-in-park-2048x1365.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/caregiver-in-park-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\caregiver-in-park-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/caregiver-in-park-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\caregiver-in-park-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/caregiver-in-park-scaled.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\caregiver-in-park-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Flexy-Care-DC-Timesheet.pdf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Flexy-Care-DC-Timesheet.pdf
+Content Type: application/pdf
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/Flexy-Care_Domiciliary-Brochure.pdf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\Flexy-Care_Domiciliary-Brochure.pdf
+Content Type: application/pdf
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/gfgrgrg-e1660574275823-1007x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\gfgrgrg-e1660574275823-1007x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/gfgrgrg-e1660574275823-295x300.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\gfgrgrg-e1660574275823-295x300.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/gfgrgrg-e1660574275823-768x781.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\gfgrgrg-e1660574275823-768x781.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/gfgrgrg-e1660574275823.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\gfgrgrg-e1660574275823.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/How-to-Check-Your-IMEI-Number-on-Any-Phone-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\How-to-Check-Your-IMEI-Number-on-Any-Phone-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/How-to-Check-Your-IMEI-Number-on-Any-Phone-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\How-to-Check-Your-IMEI-Number-on-Any-Phone-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/How-to-Check-Your-IMEI-Number-on-Any-Phone-768x513.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\How-to-Check-Your-IMEI-Number-on-Any-Phone-768x513.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/How-to-Check-Your-IMEI-Number-on-Any-Phone.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\How-to-Check-Your-IMEI-Number-on-Any-Phone.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1097353676-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1097353676-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1097353676-1536x1025.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1097353676-1536x1025.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1097353676-2048x1367.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1097353676-2048x1367.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1097353676-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1097353676-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1097353676-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1097353676-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1145989298-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1145989298-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1145989298-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1145989298-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1145989298-2048x1365.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1145989298-2048x1365.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1145989298-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1145989298-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1145989298-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1145989298-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1145989298-scaled.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1145989298-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1151429435s-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1151429435s-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1151429435s-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1151429435s-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1151429435s-2048x1366.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1151429435s-2048x1366.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1151429435s-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1151429435s-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1151429435s-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1151429435s-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-119437dfdf157-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-119437dfdf157-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-119437dfdf157-1536x1025.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-119437dfdf157-1536x1025.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-119437dfdf157-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-119437dfdf157-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-119437dfdf157-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-119437dfdf157-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-119437dfdf157.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-119437dfdf157.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120161vd8689-1024x643.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120161vd8689-1024x643.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120161vd8689-1536x965.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120161vd8689-1536x965.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120161vd8689-300x188.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120161vd8689-300x188.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120161vd8689-768x483.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120161vd8689-768x483.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120161vd8689.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120161vd8689.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120653sdd6696-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120653sdd6696-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120653sdd6696-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120653sdd6696-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120653sdd6696-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120653sdd6696-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120653sdd6696-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120653sdd6696-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-120653sdd6696.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-120653sdd6696.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1313904cc248-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1313904cc248-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1313904cc248-1536x1025.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1313904cc248-1536x1025.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1313904cc248-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1313904cc248-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1313904cc248-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1313904cc248-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1313904cc248.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1313904cc248.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1380983hh332-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1380983hh332-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1380983hh332-1536x1025.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1380983hh332-1536x1025.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1380983hh332-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1380983hh332-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1380983hh332-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1380983hh332-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1380983hh332.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1380983hh332.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1387432227-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1387432227-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1387432227-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1387432227-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1387432227-2048x1365.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1387432227-2048x1365.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1387432227-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1387432227-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1387432227-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1387432227-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-1387432227-scaled.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-1387432227-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-139741rt2679.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-139741rt2679.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-4794cscs54564-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-4794cscs54564-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-4794cscs54564-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-4794cscs54564-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-4794cscs54564-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-4794cscs54564-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-4794cscs54564-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-4794cscs54564-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-4794cscs54564.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-4794cscs54564.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-532529087-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-532529087-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-532529087.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-532529087.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-538043cc874-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-538043cc874-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-538043cc874-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-538043cc874-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-538043cc874-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-538043cc874-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-538043cc874-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-538043cc874-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-538043cc874.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-538043cc874.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-60231cd9074-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-60231cd9074-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-60231cd9074-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-60231cd9074-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-60231cd9074-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-60231cd9074-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-60231cd9074-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-60231cd9074-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-60231cd9074.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-60231cd9074.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-655718566-1024x703.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-655718566-1024x703.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-6658050c68-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-6658050c68-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-6658050c68-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-6658050c68-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-6658050c68-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-6658050c68-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-6658050c68-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-6658050c68-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-6658050c68.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-6658050c68.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-865900230-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-865900230-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-865900230-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-865900230-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-865900230-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-865900230-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-865900230.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-865900230.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-866539216-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-866539216-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-866539216-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-866539216-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-866539216-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-866539216-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-866539216.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-866539216.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-962423cc79-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-962423cc79-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-962423cc79-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-962423cc79-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-962423cc79-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-962423cc79-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-962423cc79-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-962423cc79-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-962423cc79.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-962423cc79.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/iStock-969458126.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\iStock-969458126.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/male-social-worker-takingss-care-old-woman-1024x1536.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\male-social-worker-takingss-care-old-woman-1024x1536.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/male-social-worker-takingss-care-old-woman-200x300.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\male-social-worker-takingss-care-old-woman-200x300.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/male-social-worker-takingss-care-old-woman-683x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\male-social-worker-takingss-care-old-woman-683x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/male-social-worker-takingss-care-old-woman-768x1152.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\male-social-worker-takingss-care-old-woman-768x1152.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/male-social-worker-takingss-care-old-woman.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\male-social-worker-takingss-care-old-woman.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/medium-shot-old-woman-nurse-holding-hands-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\medium-shot-old-woman-nurse-holding-hands-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/medium-shot-old-woman-nurse-holding-hands-1536x1025.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\medium-shot-old-woman-nurse-holding-hands-1536x1025.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/medium-shot-old-woman-nurse-holding-hands-2048x1367.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\medium-shot-old-woman-nurse-holding-hands-2048x1367.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/medium-shot-old-woman-nurse-holding-hands-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\medium-shot-old-woman-nurse-holding-hands-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/medium-shot-old-woman-nurse-holding-hands-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\medium-shot-old-woman-nurse-holding-hands-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/newsletter-nurse-treating-teenage-girl-ts-504704086-1024x683.webp
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\newsletter-nurse-treating-teenage-girl-ts-504704086-1024x683.webp
+Content Type: image/webp
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/newsletter-nurse-treating-teenage-girl-ts-504704086-1536x1024.webp
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\newsletter-nurse-treating-teenage-girl-ts-504704086-1536x1024.webp
+Content Type: image/webp
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/newsletter-nurse-treating-teenage-girl-ts-504704086-2048x1365.webp
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\newsletter-nurse-treating-teenage-girl-ts-504704086-2048x1365.webp
+Content Type: image/webp
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/newsletter-nurse-treating-teenage-girl-ts-504704086-300x200.webp
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\newsletter-nurse-treating-teenage-girl-ts-504704086-300x200.webp
+Content Type: image/webp
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/newsletter-nurse-treating-teenage-girl-ts-504704086-768x512.webp
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\newsletter-nurse-treating-teenage-girl-ts-504704086-768x512.webp
+Content Type: image/webp
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/newsletter-nurse-treating-teenage-girl-ts-504704086.webp
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\newsletter-nurse-treating-teenage-girl-ts-504704086.webp
+Content Type: image/webp
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/opcgl-residential-300x250.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\opcgl-residential-300x250.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/opcgl-residential.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\opcgl-residential.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/pexels-kampus-production-7551bbb667-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\pexels-kampus-production-7551bbb667-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/pexels-kampus-production-7551bbb667-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\pexels-kampus-production-7551bbb667-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/pexels-kampus-production-7551bbb667-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\pexels-kampus-production-7551bbb667-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/pexels-kampus-production-7551bbb667-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\pexels-kampus-production-7551bbb667-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/pexels-kampus-production-7551bbb667.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\pexels-kampus-production-7551bbb667.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/social-worker-taking-care-senior-woman-1024x683.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\social-worker-taking-care-senior-woman-1024x683.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/social-worker-taking-care-senior-woman-1536x1024.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\social-worker-taking-care-senior-woman-1536x1024.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/social-worker-taking-care-senior-woman-2048x1366.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\social-worker-taking-care-senior-woman-2048x1366.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/social-worker-taking-care-senior-woman-300x200.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\social-worker-taking-care-senior-woman-300x200.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/social-worker-taking-care-senior-woman-768x512.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\social-worker-taking-care-senior-woman-768x512.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/2022/08/social-worker-taking-care-senior-woman.jpg
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\2022\08\social-worker-taking-care-senior-woman.jpg
+Content Type: image/jpeg
+
+Uri: https://flexycare.co.uk/wp-content/uploads/ultimatemember/um_old_settings.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\ultimatemember\um_old_settings.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-content/uploads/ultimatemember/um_old_settings.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-content\uploads\ultimatemember\um_old_settings-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/css/dashicons.min.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\css\dashicons.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/css/dashicons.min.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\css\dashicons.min-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/css/dist/block-library/style.min.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\css\dist\block-library\style.min.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/css/dist/block-library/style.min.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\css\dist\block-library\style.min-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/fonts/dashicons.eot?99ac726223c749443b642ce33df8b800
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\fonts\dashicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://flexycare.co.uk/wp-includes/fonts/dashicons.ttf?99ac726223c749443b642ce33df8b800
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\fonts\dashicons.ttf
+Content Type: font/ttf
+
+Uri: https://flexycare.co.uk/wp-includes/js/dist/a11y.min.js?ver=cb460b4676c94bd228ed
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\dist\a11y.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\dist\dom-ready.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\dist\hooks.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\dist\i18n.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/hoverIntent.min.js?ver=1.10.2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\hoverIntent.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\imagesloaded.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\jquery\jquery-migrate.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/jquery/jquery.masonry.min.js?ver=3.1.2b
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\jquery\jquery.masonry.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\jquery\jquery.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/masonry.min.js?ver=4.2.2
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\masonry.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/thickbox/thickbox.css?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\thickbox\thickbox.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/js/thickbox/thickbox.css?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\thickbox\thickbox-1.css
+Content Type: text/css
+
+Uri: https://flexycare.co.uk/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\thickbox\thickbox.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/underscore.min.js?ver=1.13.7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\underscore.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/wp-util.min.js?ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\wp-util.min.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-includes/js/wp-util.min.js?ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-includes\js\wp-util.min-1.js
+Content Type: text/javascript
+
+Uri: https://flexycare.co.uk/wp-json/
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fabout-us%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-28
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fabout-us%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-29
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fcleaning%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-32
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fcleaning%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-33
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fcontact-us%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-36
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fcontact-us%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-37
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fcookies-policy%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-42
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fcookies-policy%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-43
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fdomiciliary-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fdomiciliary-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fdownloads%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-40
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fdownloads%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-41
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fget-started%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-44
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fget-started%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-45
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fholiday-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-4
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fholiday-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-5
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fhospital-to-home%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-6
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fhospital-to-home%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-7
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fjobs%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-34
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fjobs%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-35
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fjoin-us%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-22
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fjoin-us%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-23
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Flive-in-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-8
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Flive-in-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-9
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Flogin-4%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-38
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Flogin-4%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-39
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fnight-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-10
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fnight-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-11
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Four-carers%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-30
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Four-carers%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-31
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fpalliative-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-12
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fpalliative-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-13
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fpassword-reset%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-48
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fpassword-reset%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-49
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fpersonal-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-14
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fpersonal-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-15
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fregister%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-46
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fregister%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-47
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Frespite-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-16
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Frespite-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-17
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fsocial-companionship%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-20
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fsocial-companionship%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-21
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fspecialist-care%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-18
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fspecialist-care%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-19
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fstaffing%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-24
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fstaffing%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-25
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fwork-for-us%2F
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-26
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/oembed/1.0/embed?url=https:%2F%2Fflexycare.co.uk%2Fwork-for-us%2F&format=xml
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\oembed\1.0\embed-27
+Content Type: text/xml
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/10106
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\10106
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11268
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11268
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11270
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11270
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11271
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11271
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11278
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11278
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11279
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11279
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11280
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11280
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11282
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11282
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11291
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11291
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11292
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11292
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11293
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11293
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11301
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11301
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11305
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11305
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11366
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11366
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/11626
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\11626
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/5
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\5
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/7390
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\7390
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/7392
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\7392
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/7394
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\7394
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/7396
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\7396
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/7406
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\7406
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/8044
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\8044
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/8368
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\8368
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/8370
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\8370
+Content Type: application/json
+
+Uri: https://flexycare.co.uk/wp-json/wp/v2/pages/8378
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\wp-json\wp\v2\pages\8378
+Content Type: application/json
+
+Uri: https://fonts.googleapis.com/css?family=Playfair+Display:regular%2Cregular|Fauna+One:regular%2C500|Lato:regular%2C700|Roboto+Slab:regular%2Cdefault&ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\css
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Playfair+Display:regular%2Cregular|Fauna+One:regular%2C500|Lato:regular%2C700|Roboto+Slab:regular%2Cdefault&ver=6.9.1
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\css-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/faunaone/v16/wlpzgwTPBVpjpCuwkuEB3kZP.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\s\faunaone\v16\wlpzgwTPBVpjpCuwkuEB3kZP.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPHA.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\s\lato\v25\S6u9w4BMUTPHh6UVSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wWw.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\s\lato\v25\S6uyw4BMUTPHjx4wWw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDXbtY.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\s\playfairdisplay\v40\nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDXbtY.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\s\robotoslab\v36\BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf
+Content Type: font/ttf
+
+Uri: https://www.cqc.org.uk/sites/all/modules/custom/cqc_widget/widget.js?data-id=1-14548097371&data-host=https://www.cqc.org.uk&type=location
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\sites\all\modules\custom\cqc_widget\widget.js
+Content Type: text/javascript
+
+Uri: https://www.google.com/recaptcha/api.js?hl=en&ver=6.9
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\recaptcha\api.js
+Content Type: text/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-71V9V5TXGX
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\gtag\js
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=UA-113132487-7
+File Name: C:\Downloaded Web Sites\flexycare.co.uk\gtag\js-1
+Content Type: application/javascript
+
